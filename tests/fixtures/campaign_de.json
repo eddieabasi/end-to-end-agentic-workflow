@@ -1,0 +1,16 @@
+{
+  "name": "Northstar Alpen Trail",
+  "advertiser": "Northstar Outdoors",
+  "objective": "Drive consideration for the Trailhead insulated jacket among German hikers",
+  "geo": ["DE"],
+  "audience": {
+    "age_min": 25,
+    "age_max": 44,
+    "interests": ["hiking", "outdoors"]
+  },
+  "formats": ["ctv"],
+  "budget_usd": 20000,
+  "max_cpm": 24,
+  "brand_voice": "confident, practical, no hype",
+  "brand_safety": "strict"
+}

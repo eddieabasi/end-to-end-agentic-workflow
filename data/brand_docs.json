@@ -1,0 +1,20 @@
+[
+  {
+    "doc_id": "brand-northstar-voice",
+    "advertiser": "northstar outdoors",
+    "title": "Northstar Outdoors voice",
+    "text": "Northstar Outdoors speaks with a confident, practical voice. Prefer specific trail benefits, durable materials, and calm claims. Avoid hype, slang, and unverifiable superlatives. Primary product line: Trailhead insulated jacket."
+  },
+  {
+    "doc_id": "brand-northstar-safety",
+    "advertiser": "northstar outdoors",
+    "title": "Northstar brand safety",
+    "text": "Northstar Outdoors requires reviewed inventory. Strict campaigns must not serve beside blocked or limited brand-safety inventory. Hiking and outdoor contexts are preferred."
+  },
+  {
+    "doc_id": "brand-lumen-voice",
+    "advertiser": "lumen audio",
+    "title": "Lumen Audio voice",
+    "text": "Lumen Audio uses a bright, concise voice for commute listeners. Mention sound clarity and all-day battery. Do not use outdoor apparel language."
+  }
+]

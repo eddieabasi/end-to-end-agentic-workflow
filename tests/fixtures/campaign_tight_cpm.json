@@ -1,0 +1,16 @@
+{
+  "name": "Northstar Floor Test",
+  "advertiser": "Northstar Outdoors",
+  "objective": "Drive consideration for the Trailhead insulated jacket among US hikers",
+  "geo": ["US"],
+  "audience": {
+    "age_min": 25,
+    "age_max": 44,
+    "interests": ["hiking", "outdoors"]
+  },
+  "formats": ["ctv"],
+  "budget_usd": 50000,
+  "max_cpm": 18,
+  "brand_voice": "confident, practical, no hype",
+  "brand_safety": "strict"
+}
