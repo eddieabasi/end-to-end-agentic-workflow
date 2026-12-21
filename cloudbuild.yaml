@@ -1,0 +1,26 @@
+# Build and test only. Deploy is a separate, operator-run step so this file
+# does not create Cloud Run, Cloud SQL, Pub/Sub, or Secret Manager resources.
+steps:
+  - name: ghcr.io/astral-sh/uv:python3.12-bookworm-slim
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        uv sync --frozen --group dev
+        uv run pytest -q
+  - name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - -t
+      - ${_REGION}-docker.pkg.dev/${PROJECT_ID}/${_REPOSITORY}/end-to-end-agentic-workflow:${SHORT_SHA}
+      - .
+
+images:
+  - ${_REGION}-docker.pkg.dev/${PROJECT_ID}/${_REPOSITORY}/end-to-end-agentic-workflow:${SHORT_SHA}
+
+substitutions:
+  _REGION: us-central1
+  _REPOSITORY: agent-workflow
+
+options:
+  logging: CLOUD_LOGGING_ONLY
