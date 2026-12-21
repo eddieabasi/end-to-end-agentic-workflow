@@ -1,0 +1,16 @@
+{
+  "name": "Northstar Tiny Budget",
+  "advertiser": "Northstar Outdoors",
+  "objective": "Drive consideration for the Trailhead insulated jacket among US hikers",
+  "geo": ["US"],
+  "audience": {
+    "age_min": 25,
+    "age_max": 44,
+    "interests": ["hiking", "outdoors"]
+  },
+  "formats": ["ctv"],
+  "budget_usd": 1900,
+  "max_cpm": 28,
+  "brand_voice": "confident, practical, no hype",
+  "brand_safety": "strict"
+}
